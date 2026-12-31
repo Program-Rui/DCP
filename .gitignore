@@ -1,4 +1,6 @@
 # Local simulation files
+/sim_results/
+__pycache__/
 *.vvp
 *.vcd
 *.fsdb
