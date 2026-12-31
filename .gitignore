@@ -1,0 +1,6 @@
+# Local simulation files
+*.vvp
+*.vcd
+*.fsdb
+*.[sS][dD][fF]
+*.[sS][dD][fF].*
