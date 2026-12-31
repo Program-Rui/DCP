@@ -25,10 +25,14 @@ The [hazy images](dataset/hazy) and [reference images](dataset/gt) share the sam
 | Combinational Cell Area | 1,635.55 |
 | Sequential Cell Area | 1,027.26 |
 | **Total Cell Area** | **2,662.81** |
-| Clock Period | 10 ns |
-| Operating Frequency | 100 MHz |
+| Clock Period | 3.00 ns |
+| Operating Frequency | **333.33 MHz** |
+| Worst Setup Slack | +0.07302 ns |
+| Worst Hold Slack | 0.00000 ns |
 
-*Areas are in N16ADFP library units. The results cover the dehazing core only (`FIXED=1`, `TABLE_MAP=0`).*
+These pre-layout results cover the dehazing core only (`FIXED=1`, `TABLE_MAP=0`). Design Compiler reported no setup or hold violations with a 2 ns I/O budget and 0.05 ns clock uncertainty. Areas use N16ADFP library units.
+
+At 3 ns, the gate-level simulation matched the RTL on all **477,766 pixels** from images 0001 and 0084 and nine synthetic tests. Maximum-delay SDF annotation reported 0 errors and 83 warnings. Some negative timing limits could not be applied. Post-layout timing remains unverified.
 
 ## 本機執行方式
 
